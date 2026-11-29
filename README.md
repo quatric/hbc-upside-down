@@ -180,3 +180,11 @@ Community HBC forwarders start `00000000.app` with HBC 1.0's 64-byte build tag (
 ## License
 
 GPLv3, see `LICENSE`. The Homebrew Channel's banner art is fail0verflow's, under GPLv2 or later.
+
+
+---
+
+## Contact
+
+- Email: quatricsoftware@gmail.com
+- Discord: https://discord.gg/GDsUqK498S
